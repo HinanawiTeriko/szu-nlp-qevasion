@@ -1,0 +1,105 @@
+{
+  "seed": 42,
+  "cpu": "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+  "threads": 4,
+  "platform": "Linux-7.2.14-zen1-1-zen-x86_64-with-glibc2.44",
+  "python": "3.11.18",
+  "packages": {
+    "datasets": "4.4.1",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "pyarrow": "21.0.0",
+    "scikit-learn": "1.7.2",
+    "onnxruntime": "1.23.2",
+    "tokenizers": "0.22.1",
+    "matplotlib": "3.10.7"
+  },
+  "device": "CPUExecutionProvider",
+  "encoder": "all-MiniLM-L6-v2 / INT8 AVX512 VNNI",
+  "encoder_batch_size": 64,
+  "encoder_max_tokens": 192,
+  "preprocessing": {
+    "whitespace": "strip and collapse",
+    "case": "model tokenizers lowercase",
+    "truncation": "keep prefix and special tokens",
+    "pooling": "masked mean + L2"
+  },
+  "lr": {
+    "solver": "lbfgs",
+    "C": 1,
+    "max_iter": 400,
+    "tol": 0.0001,
+    "class_weight": "balanced",
+    "learning_rate": null,
+    "early_stopping": null
+  },
+  "tfidf": {
+    "ngrams": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "min_df": 2,
+    "max_features": 60000,
+    "sublinear_tf": true,
+    "delimiter": "__pair_sep__"
+  },
+  "direct_label_map": {
+    "Clear Reply": "Contains answer",
+    "Ambivalent Reply": "Does not contain answer",
+    "Clear Non-Reply": "Does not contain answer"
+  },
+  "qevasion_label_map": {
+    "Clear Reply": "Clear Reply",
+    "Ambivalent": "Ambivalent Reply",
+    "Clear Non-Reply": "Clear Non-Reply"
+  },
+  "qnli_label_map": {
+    "0": "Contains answer",
+    "1": "Does not contain answer"
+  },
+  "inputs": {
+    "qevasion/train.parquet": {
+      "url": "https://huggingface.co/datasets/ailsntua/QEvasion/resolve/3afc18f0b582b3cfdb927822cff57ddc6e871f9c/data/train-00000-of-00001.parquet",
+      "sha256": "eca7855ada118a526cc0361d745b0a55534ca35b8b604d2f9cec4257c5f9fcb3",
+      "bytes": 3898012,
+      "downloaded_at": "2026-12-11T11:34:16+08:00"
+    },
+    "qevasion/test.parquet": {
+      "url": "https://huggingface.co/datasets/ailsntua/QEvasion/resolve/3afc18f0b582b3cfdb927822cff57ddc6e871f9c/data/test-00000-of-00001.parquet",
+      "sha256": "d1de67bd7b7ea68b7f49fcd1f468fd434bc2de3d84146c9217d36713c0546298",
+      "bytes": 258928,
+      "downloaded_at": "2026-12-11T11:34:17+08:00"
+    },
+    "qnli/train.parquet": {
+      "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/qnli/train-00000-of-00001.parquet",
+      "sha256": "ebc7cb70a5bbde0b0336c3d51f31bb4df4673e908e8874b090b52169b1365c6c",
+      "bytes": 17528917,
+      "downloaded_at": "2026-12-11T11:34:20+08:00"
+    },
+    "qnli/validation.parquet": {
+      "url": "https://huggingface.co/datasets/nyu-mll/glue/resolve/bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c/qnli/validation-00000-of-00001.parquet",
+      "sha256": "e69311b81dc65589286091d9905a27617a90436dd215c7a59832fa8f4f336169",
+      "bytes": 872062,
+      "downloaded_at": "2026-12-11T11:34:21+08:00"
+    },
+    "minilm/tokenizer.json": {
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json",
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "bytes": 466247,
+      "downloaded_at": "2026-12-11T11:34:22+08:00"
+    },
+    "minilm/model.onnx": {
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/onnx/model_qint8_avx512_vnni.onnx",
+      "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+      "bytes": 23026053,
+      "downloaded_at": "2026-12-11T11:34:25+08:00"
+    }
+  },
+  "start_time": "2026-12-11T11:37:50+08:00"
+}

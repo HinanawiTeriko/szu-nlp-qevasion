@@ -1,0 +1,12 @@
+{
+  "QEvasion_encoding": {
+    "seconds": 46.78931584605016,
+    "unique_texts": 4947
+  },
+  "QNLI_encoding": {
+    "seconds": 445.6385108111426,
+    "unique_texts": 118979
+  },
+  "total_seconds": 554.085045438027,
+  "peak_rss_mib": 3497.37890625
+}

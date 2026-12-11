@@ -1,0 +1,62 @@
+{
+  "seed": 42,
+  "parent_matched_fine_weights": {
+    "Claims ignorance": 3.386904761904762,
+    "Clarification": 3.386904761904762,
+    "Declining to answer": 3.386904761904762,
+    "Deflection": 0.5641483244100733,
+    "Dodging": 0.5641483244100733,
+    "Explicit": 1.0727752639517345,
+    "General": 0.5641483244100733,
+    "Implicit": 0.5641483244100733,
+    "Partial/half-answer": 0.5641483244100733
+  },
+  "inputs": {
+    "qevasion/train.parquet": {
+      "url": "https://huggingface.co/datasets/ailsntua/QEvasion/resolve/3afc18f0b582b3cfdb927822cff57ddc6e871f9c/data/train-00000-of-00001.parquet",
+      "sha256": "eca7855ada118a526cc0361d745b0a55534ca35b8b604d2f9cec4257c5f9fcb3",
+      "bytes": 3898012,
+      "downloaded_at": "2026-12-11T11:34:16+08:00"
+    },
+    "qevasion/test.parquet": {
+      "url": "https://huggingface.co/datasets/ailsntua/QEvasion/resolve/3afc18f0b582b3cfdb927822cff57ddc6e871f9c/data/test-00000-of-00001.parquet",
+      "sha256": "d1de67bd7b7ea68b7f49fcd1f468fd434bc2de3d84146c9217d36713c0546298",
+      "bytes": 258928,
+      "downloaded_at": "2026-12-11T11:34:17+08:00"
+    },
+    "minilm/tokenizer.json": {
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json",
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "bytes": 466247,
+      "downloaded_at": "2026-12-11T11:34:22+08:00"
+    },
+    "minilm/model.onnx": {
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/onnx/model_qint8_avx512_vnni.onnx",
+      "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+      "bytes": 23026053,
+      "downloaded_at": "2026-12-11T11:34:25+08:00"
+    }
+  },
+  "baseline_models": {
+    "tfidf": "tfidf_unigram_bigram",
+    "minilm": "minilm_interactions"
+  },
+  "baseline_predictions_sha256": "3de82c2e13f3964621c20dbcf581ca81a982ed1a9fd315e9e2f31713778b1166",
+  "baseline_config_sha256": "a8c31e9b3d4ccb6c1e926af264ae1fec1d9cd9a4baa8e7765066e310fe1b5a2b",
+  "cluster_bootstrap_replicates": 2000,
+  "models": {
+    "tfidf": {
+      "features": 60000,
+      "iterations": 42,
+      "fit_seconds": 26.350580646889284
+    },
+    "minilm": {
+      "features": 1536,
+      "iterations": 72,
+      "fit_seconds": 3.8435150098521262,
+      "encoding_seconds": 103.62033373909071,
+      "unique_texts": 4947
+    }
+  },
+  "seconds": 138.12252072105184
+}

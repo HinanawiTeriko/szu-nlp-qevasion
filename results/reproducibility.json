@@ -1,0 +1,19 @@
+{
+  "configs_match_except_start_time": true,
+  "byte_identical_files": {
+    "metrics.csv": "58fcb735db73e1d061c1201edad50c77d7539def61267a85535ae78c4cfcf062",
+    "predictions.csv": "3de82c2e13f3964621c20dbcf581ca81a982ed1a9fd315e9e2f31713778b1166",
+    "data_stats.json": "9eeab5a0f3607338fc90750ed2444228c70e1d242cd940d2fa538945feda7015",
+    "errors.csv": "51703072944b02bf406ef19e30a63c877e6b47e704ffdf03dbff0ee0c74670bb",
+    "analysis.json": "9df4c490c0d92e0bd9b7e721aaaa9e630e496f0e153c8b612807daeda16e8159"
+  },
+  "prediction_rows": 23392,
+  "run_seconds": [
+    554.085045438027,
+    629.4070826480165
+  ],
+  "peak_rss_mib": [
+    3497.37890625,
+    3538.42578125
+  ]
+}

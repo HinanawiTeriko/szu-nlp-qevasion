@@ -1,0 +1,340 @@
+{
+  "QEvasion": {
+    "train": {
+      "source_split": "train",
+      "raw_rows": 3448,
+      "raw_field_types": {
+        "title": "object",
+        "date": "object",
+        "president": "object",
+        "url": "object",
+        "question_order": "int64",
+        "interview_question": "object",
+        "interview_answer": "object",
+        "gpt3.5_summary": "object",
+        "gpt3.5_prediction": "object",
+        "question": "object",
+        "annotator_id": "object",
+        "annotator1": "object",
+        "annotator2": "object",
+        "annotator3": "object",
+        "inaudible": "bool",
+        "multiple_questions": "bool",
+        "affirmative_questions": "bool",
+        "index": "int64",
+        "clarity_label": "object",
+        "evasion_label": "object"
+      },
+      "raw_field_missing": {
+        "title": 0,
+        "date": 0,
+        "president": 0,
+        "url": 0,
+        "question_order": 0,
+        "interview_question": 0,
+        "interview_answer": 0,
+        "gpt3.5_summary": 0,
+        "gpt3.5_prediction": 0,
+        "question": 0,
+        "annotator_id": 0,
+        "annotator1": 3448,
+        "annotator2": 3448,
+        "annotator3": 3448,
+        "inaudible": 0,
+        "multiple_questions": 0,
+        "affirmative_questions": 0,
+        "index": 0,
+        "clarity_label": 0,
+        "evasion_label": 0
+      },
+      "missing_core": 0,
+      "empty_core": 0,
+      "duplicate_pairs": 76,
+      "duplicate_pairs_same_label": 60,
+      "groups": 287,
+      "used_rows": 2845,
+      "used_groups": 248,
+      "label_counts": {
+        "Ambivalent Reply": 1681,
+        "Clear Reply": 884,
+        "Clear Non-Reply": 280
+      },
+      "majority_fractions": {
+        "Ambivalent Reply": 0.5908611599297012,
+        "Clear Reply": 0.31072056239015816,
+        "Clear Non-Reply": 0.0984182776801406
+      },
+      "word_lengths": {
+        "text_a": {
+          "count": 2845.0,
+          "mean": 14.621441124780317,
+          "std": 9.036713912942583,
+          "min": 1.0,
+          "50%": 13.0,
+          "95%": 31.0,
+          "max": 80.0
+        },
+        "text_b": {
+          "count": 2845.0,
+          "mean": 303.9138840070299,
+          "std": 308.7184810275898,
+          "min": 1.0,
+          "50%": 213.0,
+          "95%": 941.0,
+          "max": 2117.0
+        }
+      }
+    },
+    "eval": {
+      "source_split": "test",
+      "raw_rows": 308,
+      "raw_field_types": {
+        "title": "object",
+        "date": "object",
+        "president": "object",
+        "url": "object",
+        "question_order": "int64",
+        "interview_question": "object",
+        "interview_answer": "object",
+        "gpt3.5_summary": "object",
+        "gpt3.5_prediction": "object",
+        "question": "object",
+        "annotator_id": "object",
+        "annotator1": "object",
+        "annotator2": "object",
+        "annotator3": "object",
+        "inaudible": "bool",
+        "multiple_questions": "bool",
+        "affirmative_questions": "bool",
+        "index": "int64",
+        "clarity_label": "object",
+        "evasion_label": "object"
+      },
+      "raw_field_missing": {
+        "title": 308,
+        "date": 308,
+        "president": 308,
+        "url": 0,
+        "question_order": 0,
+        "interview_question": 0,
+        "interview_answer": 0,
+        "gpt3.5_summary": 308,
+        "gpt3.5_prediction": 308,
+        "question": 0,
+        "annotator_id": 308,
+        "annotator1": 0,
+        "annotator2": 0,
+        "annotator3": 0,
+        "inaudible": 0,
+        "multiple_questions": 0,
+        "affirmative_questions": 0,
+        "index": 0,
+        "clarity_label": 0,
+        "evasion_label": 308
+      },
+      "missing_core": 0,
+      "empty_core": 0,
+      "duplicate_pairs": 0,
+      "duplicate_pairs_same_label": 0,
+      "groups": 56,
+      "used_rows": 308,
+      "used_groups": 56,
+      "label_counts": {
+        "Ambivalent Reply": 206,
+        "Clear Reply": 79,
+        "Clear Non-Reply": 23
+      },
+      "majority_fractions": {
+        "Ambivalent Reply": 0.6688311688311688,
+        "Clear Reply": 0.2564935064935065,
+        "Clear Non-Reply": 0.07467532467532467
+      },
+      "word_lengths": {
+        "text_a": {
+          "count": 308.0,
+          "mean": 15.25974025974026,
+          "std": 8.987726118391725,
+          "min": 3.0,
+          "50%": 14.0,
+          "95%": 33.0,
+          "max": 66.0
+        },
+        "text_b": {
+          "count": 308.0,
+          "mean": 326.3084415584416,
+          "std": 257.43197892289174,
+          "min": 1.0,
+          "50%": 291.5,
+          "95%": 814.0,
+          "max": 1309.0
+        }
+      }
+    },
+    "overlapping_groups": 39,
+    "removed_same_group": 590,
+    "removed_same_answer_other_group": 13,
+    "labels_before_filtering": {
+      "train": {
+        "Ambivalent Reply": 2040,
+        "Clear Reply": 1052,
+        "Clear Non-Reply": 356
+      },
+      "eval": {
+        "Ambivalent Reply": 206,
+        "Clear Reply": 79,
+        "Clear Non-Reply": 23
+      }
+    },
+    "train_evasion": {
+      "Explicit": 884,
+      "Dodging": 568,
+      "Implicit": 418,
+      "General": 320,
+      "Deflection": 304,
+      "Declining to answer": 110,
+      "Claims ignorance": 99,
+      "Partial/half-answer": 71,
+      "Clarification": 71
+    },
+    "eval_evasion_votes": {
+      "Explicit": 239,
+      "Implicit": 175,
+      "Dodging": 173,
+      "General": 172,
+      "Deflection": 75,
+      "Declining to answer": 33,
+      "Claims ignorance": 27,
+      "Partial/half-answer": 18,
+      "Clarification": 12
+    },
+    "train_president": {
+      "Donald J. Trump": 1203,
+      "Barack Obama": 863,
+      "Joseph R. Biden": 397,
+      "George W. Bush": 382
+    },
+    "eval_president": {
+      "Unknown": 190,
+      "George W. Bush": 87,
+      "Barack Obama": 29,
+      "Donald J. Trump": 2
+    }
+  },
+  "QNLI": {
+    "train": {
+      "source_split": "train",
+      "raw_rows": 104743,
+      "raw_field_types": {
+        "question": "object",
+        "sentence": "object",
+        "label": "int64",
+        "idx": "int32"
+      },
+      "raw_field_missing": {
+        "question": 0,
+        "sentence": 0,
+        "label": 0,
+        "idx": 0
+      },
+      "missing_core": 0,
+      "empty_core": 0,
+      "duplicate_pairs": 0,
+      "duplicate_pairs_same_label": 0,
+      "groups": 52319,
+      "used_rows": 104739,
+      "used_groups": 52317,
+      "label_counts": {
+        "Contains answer": 52375,
+        "Does not contain answer": 52364
+      },
+      "majority_fractions": {
+        "Contains answer": 0.5000525114809192,
+        "Does not contain answer": 0.4999474885190808
+      },
+      "word_lengths": {
+        "text_a": {
+          "count": 104739.0,
+          "mean": 9.931248150163741,
+          "std": 3.544968829977511,
+          "min": 1.0,
+          "50%": 9.0,
+          "95%": 16.0,
+          "max": 40.0
+        },
+        "text_b": {
+          "count": 104739.0,
+          "mean": 26.52151538586391,
+          "std": 12.577576216664811,
+          "min": 1.0,
+          "50%": 24.0,
+          "95%": 49.0,
+          "max": 337.0
+        }
+      }
+    },
+    "eval": {
+      "source_split": "validation",
+      "raw_rows": 5463,
+      "raw_field_types": {
+        "question": "object",
+        "sentence": "object",
+        "label": "int64",
+        "idx": "int32"
+      },
+      "raw_field_missing": {
+        "question": 0,
+        "sentence": 0,
+        "label": 0,
+        "idx": 0
+      },
+      "missing_core": 0,
+      "empty_core": 0,
+      "duplicate_pairs": 0,
+      "duplicate_pairs_same_label": 0,
+      "groups": 4100,
+      "used_rows": 5463,
+      "used_groups": 4100,
+      "label_counts": {
+        "Does not contain answer": 2761,
+        "Contains answer": 2702
+      },
+      "majority_fractions": {
+        "Does not contain answer": 0.5053999633900788,
+        "Contains answer": 0.4946000366099213
+      },
+      "word_lengths": {
+        "text_a": {
+          "count": 5463.0,
+          "mean": 10.043382756727073,
+          "std": 3.6205685621246997,
+          "min": 3.0,
+          "50%": 10.0,
+          "95%": 17.0,
+          "max": 33.0
+        },
+        "text_b": {
+          "count": 5463.0,
+          "mean": 27.58813838550247,
+          "std": 13.62927385102454,
+          "min": 1.0,
+          "50%": 25.0,
+          "95%": 54.0,
+          "max": 153.0
+        }
+      }
+    },
+    "overlapping_groups": 2,
+    "removed_same_group": 4,
+    "removed_same_answer_other_group": 0,
+    "labels_before_filtering": {
+      "train": {
+        "Contains answer": 52377,
+        "Does not contain answer": 52366
+      },
+      "eval": {
+        "Does not contain answer": 2761,
+        "Contains answer": 2702
+      }
+    }
+  }
+}

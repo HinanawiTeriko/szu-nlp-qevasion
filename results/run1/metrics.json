@@ -1,0 +1,374 @@
+[
+  {
+    "task": "QEvasion",
+    "model": "majority",
+    "accuracy": 0.6688311688311688,
+    "macro_precision": 0.22294372294372292,
+    "macro_recall": 0.3333333333333333,
+    "macro_f1": 0.26718547341115434,
+    "classes": {
+      "Clear Reply": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 79
+      },
+      "Ambivalent Reply": {
+        "precision": 0.6688311688311688,
+        "recall": 1.0,
+        "f1": 0.8015564202334631,
+        "support": 206
+      },
+      "Clear Non-Reply": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 23
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        79,
+        0
+      ],
+      [
+        0,
+        206,
+        0
+      ],
+      [
+        0,
+        23,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "QEvasion",
+    "model": "tfidf_unigram",
+    "accuracy": 0.551948051948052,
+    "macro_precision": 0.40445956160241875,
+    "macro_recall": 0.4403770217631752,
+    "macro_f1": 0.4146125255149669,
+    "classes": {
+      "Clear Reply": {
+        "precision": 0.2638888888888889,
+        "recall": 0.24050632911392406,
+        "f1": 0.25165562913907286,
+        "support": 79
+      },
+      "Ambivalent Reply": {
+        "precision": 0.7244897959183674,
+        "recall": 0.6893203883495146,
+        "f1": 0.7064676616915423,
+        "support": 206
+      },
+      "Clear Non-Reply": {
+        "precision": 0.225,
+        "recall": 0.391304347826087,
+        "f1": 0.2857142857142857,
+        "support": 23
+      }
+    },
+    "confusion_matrix": [
+      [
+        19,
+        47,
+        13
+      ],
+      [
+        46,
+        142,
+        18
+      ],
+      [
+        7,
+        7,
+        9
+      ]
+    ],
+    "seconds": 2.484292541164905,
+    "features": 10915,
+    "iterations": 39
+  },
+  {
+    "task": "QEvasion",
+    "model": "tfidf_unigram_bigram",
+    "accuracy": 0.564935064935065,
+    "macro_precision": 0.4369524772032984,
+    "macro_recall": 0.4469813145534889,
+    "macro_f1": 0.44130939309089245,
+    "classes": {
+      "Clear Reply": {
+        "precision": 0.2823529411764706,
+        "recall": 0.3037974683544304,
+        "f1": 0.2926829268292683,
+        "support": 79
+      },
+      "Ambivalent Reply": {
+        "precision": 0.7208121827411168,
+        "recall": 0.6893203883495146,
+        "f1": 0.7047146401985112,
+        "support": 206
+      },
+      "Clear Non-Reply": {
+        "precision": 0.3076923076923077,
+        "recall": 0.34782608695652173,
+        "f1": 0.32653061224489793,
+        "support": 23
+      }
+    },
+    "confusion_matrix": [
+      [
+        24,
+        48,
+        7
+      ],
+      [
+        53,
+        142,
+        11
+      ],
+      [
+        8,
+        7,
+        8
+      ]
+    ],
+    "seconds": 6.900043278001249,
+    "features": 60000,
+    "iterations": 45
+  },
+  {
+    "task": "QEvasion",
+    "model": "minilm_concat",
+    "accuracy": 0.5324675324675324,
+    "macro_precision": 0.42062068729930996,
+    "macro_recall": 0.45928243325799306,
+    "macro_f1": 0.4218041752468385,
+    "classes": {
+      "Clear Reply": {
+        "precision": 0.36585365853658536,
+        "recall": 0.379746835443038,
+        "f1": 0.37267080745341613,
+        "support": 79
+      },
+      "Ambivalent Reply": {
+        "precision": 0.7352941176470589,
+        "recall": 0.6067961165048543,
+        "f1": 0.6648936170212766,
+        "support": 206
+      },
+      "Clear Non-Reply": {
+        "precision": 0.16071428571428573,
+        "recall": 0.391304347826087,
+        "f1": 0.22784810126582278,
+        "support": 23
+      }
+    },
+    "confusion_matrix": [
+      [
+        30,
+        37,
+        12
+      ],
+      [
+        46,
+        125,
+        35
+      ],
+      [
+        6,
+        8,
+        9
+      ]
+    ],
+    "features": 768,
+    "iterations": 48,
+    "seconds": 0.7330119370017201
+  },
+  {
+    "task": "QEvasion",
+    "model": "minilm_interactions",
+    "accuracy": 0.5292207792207793,
+    "macro_precision": 0.42063288615454725,
+    "macro_recall": 0.45779611116157537,
+    "macro_f1": 0.42504589348509475,
+    "classes": {
+      "Clear Reply": {
+        "precision": 0.3723404255319149,
+        "recall": 0.4430379746835443,
+        "f1": 0.4046242774566474,
+        "support": 79
+      },
+      "Ambivalent Reply": {
+        "precision": 0.7228915662650602,
+        "recall": 0.5825242718446602,
+        "f1": 0.6451612903225806,
+        "support": 206
+      },
+      "Clear Non-Reply": {
+        "precision": 0.16666666666666666,
+        "recall": 0.34782608695652173,
+        "f1": 0.22535211267605634,
+        "support": 23
+      }
+    },
+    "confusion_matrix": [
+      [
+        35,
+        36,
+        8
+      ],
+      [
+        54,
+        120,
+        32
+      ],
+      [
+        5,
+        10,
+        8
+      ]
+    ],
+    "features": 1536,
+    "iterations": 49,
+    "seconds": 1.4254421850200742
+  },
+  {
+    "task": "QNLI",
+    "model": "majority",
+    "accuracy": 0.4946000366099213,
+    "macro_precision": 0.24730001830496065,
+    "macro_recall": 0.5,
+    "macro_f1": 0.3309246785058175,
+    "classes": {
+      "Contains answer": {
+        "precision": 0.4946000366099213,
+        "recall": 1.0,
+        "f1": 0.661849357011635,
+        "support": 2702
+      },
+      "Does not contain answer": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2761
+      }
+    },
+    "confusion_matrix": [
+      [
+        2702,
+        0
+      ],
+      [
+        2761,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "QNLI",
+    "model": "tfidf_target",
+    "accuracy": 0.6119348343401062,
+    "macro_precision": 0.6120850468621115,
+    "macro_recall": 0.6115811298913089,
+    "macro_f1": 0.6113328400587634,
+    "classes": {
+      "Contains answer": {
+        "precision": 0.6142969363707776,
+        "recall": 0.5788304959289415,
+        "f1": 0.5960365853658537,
+        "support": 2702
+      },
+      "Does not contain answer": {
+        "precision": 0.6098731573534453,
+        "recall": 0.6443317638536762,
+        "f1": 0.6266290947516732,
+        "support": 2761
+      }
+    },
+    "confusion_matrix": [
+      [
+        1564,
+        1138
+      ],
+      [
+        982,
+        1779
+      ]
+    ],
+    "seconds": 25.07007641904056,
+    "features": 60000,
+    "iterations": 61
+  },
+  {
+    "task": "QNLI",
+    "model": "minilm_direct_transfer",
+    "accuracy": 0.5839282445542742,
+    "macro_precision": 0.5888379467112198,
+    "macro_recall": 0.5824937247175754,
+    "macro_f1": 0.5757167796691189,
+    "classes": {
+      "Contains answer": {
+        "precision": 0.6071964017991005,
+        "recall": 0.4496669133974833,
+        "f1": 0.5166914735275356,
+        "support": 2702
+      },
+      "Does not contain answer": {
+        "precision": 0.5704794916233391,
+        "recall": 0.7153205360376675,
+        "f1": 0.6347420858107022,
+        "support": 2761
+      }
+    },
+    "confusion_matrix": [
+      [
+        1215,
+        1487
+      ],
+      [
+        786,
+        1975
+      ]
+    ],
+    "seconds": 0.20389542100019753
+  },
+  {
+    "task": "QNLI",
+    "model": "minilm_adapted",
+    "accuracy": 0.7473915431081823,
+    "macro_precision": 0.7483263122077816,
+    "macro_recall": 0.747698191823246,
+    "macro_f1": 0.7472872127317575,
+    "classes": {
+      "Contains answer": {
+        "precision": 0.7301532033426184,
+        "recall": 0.7760917838638046,
+        "f1": 0.7524219590958019,
+        "support": 2702
+      },
+      "Does not contain answer": {
+        "precision": 0.7664994210729448,
+        "recall": 0.7193045997826875,
+        "f1": 0.742152466367713,
+        "support": 2761
+      }
+    },
+    "confusion_matrix": [
+      [
+        2097,
+        605
+      ],
+      [
+        775,
+        1986
+      ]
+    ],
+    "features": 1536,
+    "iterations": 26,
+    "seconds": 12.887327414005995
+  }
+]
